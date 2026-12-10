@@ -57,7 +57,7 @@ NumPy, matplotlib, seaborn), Excel и Google Sheets (QUERY, сводные та�
 * Описание интеграций: **REST API**, JSON, Swagger, Postman
 
 ### Аналитика данных (Data Analysis)
-* **SQL** (PostgreSQL): сложные запросы, JOIN, GROUP BY, оконные функции
+* **SQL** (PostgreSQL): JOIN, GROUP BY, подзапросы; оконные функции — в активной практике
 * **Python**: pandas, NumPy, matplotlib, seaborn (EDA, визуализация)
 * Статистика и A/B-тестирование: t-критерий Стьюдента, критерий Манна-Уитни
 * Метрики продукта: LTV, Retention, конверсия, когортный анализ
